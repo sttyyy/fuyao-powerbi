@@ -1,0 +1,10 @@
+* text=auto
+*.pbix binary
+*.exe binary
+*.gif binary
+*.xlsx binary
+*.pptx binary
+*.docx binary
+*.pdf binary
+*.png binary
+*.csv -text

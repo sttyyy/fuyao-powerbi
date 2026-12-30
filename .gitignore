@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.key
+*.pem
+*.log
+build/
+dist/
+~$*
+*.pbix
+!src/福耀玻璃财务分析_离线浏览.pbix
